@@ -65,7 +65,6 @@ Worked on enterprise backend services, REST APIs, ETL pipelines and Azure DevOps
 - Co-founder of Groovy Bugz, where I'm building the business and its technology from the ground up.
 - Solved 600+ algorithmic problems across competitive programming platforms.
 - Former Operations & PR Head at SPIC MACAY, NIT Durgapur.
-- Interested in distributed systems, AI infrastructure and understanding how software works under the hood.
 
 ## Connect
 
