@@ -1,12 +1,14 @@
 # Hi, I'm Deeptangshu Paul.
 
-**Software Engineer · Backend Systems · Applied AI**
+**Software Engineer · Applied AI · Backend Systems · Co-founder**
 
-I'm a Computer Science graduate from NIT Durgapur (2026), currently working at IndusInd Bank and previously at MAQ Software.
+I'm a Computer Science graduate from NIT Durgapur, currently building internal applications and data infrastructure at IndusInd Bank. Previously, I worked on backend services and data pipelines at MAQ Software.
 
-I enjoy building software that solves actual problems. My interests lie at the intersection of backend engineering, AI infrastructure and systems programming.
+Outside of work, I've been building an LLM evaluation platform, writing an HTTP server from scratch in C++, and co-founding Groovy Bugz. I like working on problems that force me to learn something I don't already know.
 
-Lately, I've been exploring how to evaluate AI systems beyond simple demos, make their behaviour observable, and measure whether changes actually improve them.
+I'm particularly interested in the engineering behind reliable AI systems: how we measure their performance, understand their failures, and make them dependable enough for real-world use.
+
+Long term, I want to build products that people genuinely depend on, not just software that looks good in a demo.
 
 ## Selected Projects
 
@@ -40,11 +42,11 @@ A full-stack application that converts lengthy PDF documents into structured, re
 
 **IndusInd Bank — Associate Data Scientist**
 
-Building Python applications, data pipelines and automated audit workflows using SQL, Databricks and React.
+Building internal applications and data infrastructure for audit automation. Automated the execution of 250+ SQL audit queries and developed reporting workflows using Python, React and Databricks.
 
 **MAQ Software — Former Software Engineering Intern**
 
-Worked on backend services, REST APIs, ETL pipelines and CI/CD workflows for enterprise applications.
+Worked on enterprise backend services, REST APIs, ETL pipelines and Azure DevOps CI/CD workflows.
 
 ## Technologies I Work With
 
